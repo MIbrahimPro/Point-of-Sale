@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 // import { Switch, Flex, Text, Button, Avatar } from "@radix-ui/themes";
-import { Flex, Avatar, Box, Text } from "@radix-ui/themes";
+import { Flex, Avatar, Box } from "@radix-ui/themes";
 // import { Moon, SunDim, PanelLeftOpen, PanelLeftClose, House, ShoppingBasket, ShoppingCart, History, UsersRound, LogOut } from 'lucide-react';
-import { PanelLeftOpen, PanelLeftClose, House, ShoppingBasket, ShoppingCart, History, UsersRound, LogOut } from 'lucide-react';
+import { PanelLeftOpen, PanelLeftClose, House, ShoppingBasket, ShoppingCart, History, UsersRound, LogOut, FileSpreadsheet, BadgePlus } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 function Navbar() {
@@ -69,7 +69,7 @@ function Navbar() {
         <>
             <div
                 // className={`fixed top-0 border-b-1 w-full h-10 flex justify-between items-center px-4 z-10 ${isDarkMode ? 'bg-gray-900 border-gray-700' : 'bg-white border-gray-300'}`}>
-                className='fixed top-0 border-b-1 w-full h-10 flex justify-between items-center px-4 z-10 bg-gray-930 border-gray-300'>
+                className='fixed top-0 shadow-md w-full h-10 flex justify-between items-center px-4 z-10 bg-gray-930 border-gray-300'>
 
                 <div className="flex justify-start items-center gap-4">
                     {SidebarOpen ? (
@@ -141,6 +141,10 @@ function Navbar() {
                         <ShoppingBasket color="rgb(48, 48, 48)" size={16} strokeWidth={2.5} />
                         <p className="text-gray-800 font-medium">Products</p>
                     </Link>
+                    <Link to="/add-product" className="rounded-xl px-3 py-1 bg-gray-100 flex justify-start items-center gap-3 hover:bg-gray-30 w-full">
+                        <BadgePlus color="rgb(48, 48, 48)" size={16} strokeWidth={2.5} />
+                        <p className="text-gray-800 font-medium">Add Product</p>
+                    </Link>
                     <Link to="/new-order" className="rounded-xl px-3 py-1 bg-gray-100 flex justify-start items-center gap-3 hover:bg-gray-30 w-full">
                         <ShoppingCart color="rgb(48, 48, 48)" size={16} strokeWidth={2.5} />
                         <p className="text-gray-800 font-medium">New Order</p>
@@ -152,6 +156,10 @@ function Navbar() {
                     <Link to="/accounts" className="rounded-xl px-3 py-1 bg-gray-100 flex justify-start items-center gap-3 hover:bg-gray-30 w-full">
                         <UsersRound color="rgb(48, 48, 48)" size={16} strokeWidth={2.5} />
                         <p className="text-gray-800 font-medium">Accounts</p>
+                    </Link>
+                    <Link to="/import" className="rounded-xl px-3 py-1 bg-gray-100 flex justify-start items-center gap-3 hover:bg-gray-30 w-full">
+                        <FileSpreadsheet color="rgb(48, 48, 48)" size={16} strokeWidth={2.5} />
+                        <p className="text-gray-800 font-medium">Import Data</p>
                     </Link>
                 </div>
                 <div className="flex justify-start items-start m-3 mb-8 mt-3 w-full flex-col">
